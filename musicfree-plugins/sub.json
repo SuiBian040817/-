@@ -1,0 +1,44 @@
+{
+  "plugins": [
+    {
+      "name": "bilibili",
+      "url": "https://raw.githubusercontent.com/SuiBian040817/-/main/musicfree-plugins/bilibili-source.plugin.js"
+    },
+    {
+      "name": "qq",
+      "url": "https://raw.githubusercontent.com/SuiBian040817/-/main/musicfree-plugins/qq-source.plugin.js"
+    },
+    {
+      "name": "kuwo",
+      "url": "https://raw.githubusercontent.com/SuiBian040817/-/main/musicfree-plugins/kuwo-source.plugin.js"
+    },
+    {
+      "name": "kugou",
+      "url": "https://raw.githubusercontent.com/SuiBian040817/-/main/musicfree-plugins/kugou-source.plugin.js"
+    },
+    {
+      "name": "migu",
+      "url": "https://raw.githubusercontent.com/SuiBian040817/-/main/musicfree-plugins/migu-source.plugin.js"
+    },
+    {
+      "name": "netease",
+      "url": "https://raw.githubusercontent.com/SuiBian040817/-/main/musicfree-plugins/netease-source.plugin.js"
+    },
+    {
+      "name": "qishui",
+      "url": "https://raw.githubusercontent.com/SuiBian040817/-/main/musicfree-plugins/qishui-source.plugin.js"
+    },
+    {
+      "name": "qianqian",
+      "url": "https://raw.githubusercontent.com/SuiBian040817/-/main/musicfree-plugins/qianqian-source.plugin.js"
+    },
+    {
+      "name": "joox",
+      "url": "https://raw.githubusercontent.com/SuiBian040817/-/main/musicfree-plugins/joox-source.plugin.js"
+    },
+    {
+      "name": "hwmusic",
+      "url": "https://raw.githubusercontent.com/SuiBian040817/-/main/musicfree-plugins/hwmusic-source.plugin.js"
+    }
+  ]
+}
